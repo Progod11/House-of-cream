@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>House of Creams – Ulhasnagar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+        content="House of Creams (HOC), Madhuban Chowk, Ulhasnagar – thickshakes, ice creams, sundaes and more. Scan our QR for reviews, Insta and offers.">
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    :root {
+      --pink: #ec4899;
+      --yellow: #facc15;
+      --bg: #0f172a;
+      --cream: #fef3c7;
+      --text: #111827;
+      --accent: #22c55e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f9fafb;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(10px);
+    }
+
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #f9fafb;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .logo-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 20%, #fef3c7, #fb7185);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      color: #7c2d12;
+      font-weight: 700;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      font-size: 0.9rem;
+      color: #e5e7eb;
+    }
+
+    nav a:hover {
+      color: #fbbf24;
+    }
+
+    .nav-cta {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      color: #f9fafb;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at top, #fee2e2, #fef9c3 45%, #f9fafb 100%);
+      padding: 50px 18px 40px;
+    }
+
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      background: rgba(56, 189, 248, 0.12);
+      color: #0369a1;
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #0f172a;
+    }
+
+    .hero-title span {
+      color: var(--pink);
+    }
+
+    .hero-subtitle {
+      font-size: 0.98rem;
+      color: #4b5563;
+      margin-bottom: 18px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+      font-size: 0.8rem;
+    }
+
+    .hero-badges span {
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.08);
+      color: #1d4ed8;
+    }
+
+    .hero-badges span:nth-child(2) {
+      background: rgba(34, 197, 94, 0.08);
+      color: #15803d;
+    }
+
+    .hero-badges span:nth-child(3) {
+      background: rgba(248, 113, 113, 0.1);
+      color: #b91c1c;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .btn-primary {
+      padding: 11px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #ec4899, #db2777);
+      color: #f9fafb;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 12px 30px rgba(190, 24, 93, 0.35);
+    }
+
+    .btn-ghost {
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: 1px dashed rgba(148, 163, 184, 0.7);
+      font-size: 0.9rem;
+      color: #374151;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.7);
+    }
+
+    .hero-note {
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+
+    .hero-right {
+      position: relative;
+    }
+
+    .hero-card {
+      border-radius: 24px;
+      padding: 18px 16px;
+      background: linear-gradient(145deg, #0f172a, #111827 55%, #1e293b);
+      color: #e5e7eb;
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.6);
+    }
+
+    .hero-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .hero-card-title {
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .hero-chip {
+      font-size: 0.7rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(251, 191, 36, 0.15);
+      color: #fde68a;
+    }
+
+    .hero-video {
+      border-radius: 18px;
+      overflow: hidden;
+      background: #020617;
+      aspect-ratio: 9/16;
+      margin-bottom: 12px;
+    }
+
+    .hero-video iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .hero-card-footer {
+      font-size: 0.8rem;
+      color: #9ca3af;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .hero-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.18);
+      color: #e0f2fe;
+      font-size: 0.7rem;
+    }
+
+    /* Sections */
+    .section {
+      padding: 40px 18px;
+    }
+
+    .section-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+
+    .section-subtitle {
+      font-size: 0.9rem;
+      color: #6b7280;
+      margin-bottom: 20px;
+    }
+
+    /* Highlights */
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .highlight-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 14px 14px 16px;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+      border: 1px solid #f3f4f6;
+    }
+
+    .highlight-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .highlight-title {
+      font-size: 0.98rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .highlight-text {
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+
+    .highlight-icon.orange {
+      background: rgba(249, 115, 22, 0.1);
+      color: #ea580c;
+    }
+
+    .highlight-icon.pink {
+      background: rgba(236, 72, 153, 0.1);
+      color: #db2777;
+    }
+
+    .highlight-icon.green {
+      background: rgba(34, 197, 94, 0.1);
+      color: #16a34a;
+    }
+
+    /* Menu teaser */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .item-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 12px 12px 14px;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+      border: 1px solid #f3f4f6;
+    }
+
+    .item-chip {
+      font-size: 0.7rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.08);
+      color: #1d4ed8;
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+
+    .item-name {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .item-price {
+      font-size: 0.9rem;
+      color: #16a34a;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .item-desc {
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+
+    .menu-note {
+      font-size: 0.8rem;
+      color: #9ca3af;
+      margin-top: 10px;
+    }
+
+    /* QR CTA section */
+    .qr-cta {
+      background: linear-gradient(135deg, #0f172a, #1f2937);
+      color: #e5e7eb;
+    }
+
+    .qr-cta-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+      gap: 26px;
+      align-items: center;
+    }
+
+    .qr-steps {
+      font-size: 0.9rem;
+      margin-top: 12px;
+    }
+
+    .qr-steps li {
+      margin-bottom: 4px;
+    }
+
+    .qr-tag {
+      font-size: 0.75rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(248, 250, 252, 0.1);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .qr-tag i {
+      color: #a5b4fc;
+    }
+
+    .qr-right-card {
+      background: rgba(15, 23, 42, 0.98);
+      border-radius: 20px;
+      padding: 18px 16px;
+      box-shadow: 0 16px 38px rgba(15, 23, 42, 0.8);
+      text-align: center;
+    }
+
+    .qr-label {
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+      color: #cbd5f5;
+    }
+
+    .qr-image-placeholder {
+      width: 160px;
+      height: 160px;
+      margin: 0 auto 10px;
+      border-radius: 18px;
+      border: 2px dashed rgba(148, 163, 184, 0.8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      color: #9ca3af;
+      background: rgba(15, 23, 42, 0.5);
+    }
+
+    .qr-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 8px;
+      font-size: 0.75rem;
+    }
+
+    .qr-pill {
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.18);
+      color: #6ee7b7;
+    }
+
+    /* Contact/Footer */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 22px;
+    }
+
+    .contact-list {
+      list-style: none;
+      font-size: 0.9rem;
+      color: #4b5563;
+    }
+
+    .contact-list li {
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .contact-list i {
+      width: 18px;
+      color: #f97316;
+    }
+
+    .hours-box {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 12px 14px;
+      box-shadow: 0 8px 18px rgba(15, 23, 42, 0.06);
+      font-size: 0.85rem;
+    }
+
+    .footer {
+      padding: 16px 18px 20px;
+      font-size: 0.78rem;
+      color: #9ca3af;
+      text-align: center;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .footer span {
+      color: #ef4444;
+    }
+    /* Dark mode base */
+body.dark {
+  background:#020617;
+  color:#e5e7eb;
+}
+
+/* Hero background when dark */
+body.dark .hero {
+  background: radial-gradient(circle at top, #0f172a, #020617 55%, #020617 100%);
+}
+
+/* Cards and sections darker */
+body.dark .highlight-card,
+body.dark .item-card,
+body.dark .hours-box,
+body.dark .section {
+  background:#020617;
+  color:#e5e7eb;
+}
+
+/* Menu section */
+body.dark #menu {
+  background:#0f172a !important;
+}
+
+/* Text tweaks */
+body.dark .section-title,
+body.dark .hero-title {
+  color:#f9fafb;
+}
+
+body.dark .section-subtitle,
+body.dark .hero-subtitle,
+body.dark .hero-note,
+body.dark .menu-note {
+  color:#9ca3af;
+}
+
+/* Navbar */
+body.dark header {
+  background:rgba(15,23,42,0.98);
+}
+
+/* Footer */
+body.dark .footer {
+  background:#020617;
+  border-top-color:#1f2937;
+  color:#6b7280;
+}
+
+
+    @media (max-width: 900px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .qr-cta-inner {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      nav ul {
+        display: none;
+      }
+
+      .hero-inner {
+        gap: 26px;
+      }
+
+      .highlights-grid,
+      .menu-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-title {
+        font-size: 1.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <div class="nav-inner">
+      <a href="#top" class="logo">
+        <div class="logo-badge">HC</div>
+        <span>House of Creams</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#qr">Scan & Review</a></li>
+          <li><a href="#contact">Visit Us</a></li>
+        </ul>
+      </nav>
+      <a href="#qr" class="nav-cta">
+        <i class="fa-solid fa-qrcode"></i>
+        Scan at Counter
+      </a>
+      <button id="themeToggle"
+        style="
+          border:none;
+          background:transparent;
+          color:#e5e7eb;
+          cursor:pointer;
+          display:flex;
+          align-items:center;
+          gap:6px;
+          font-size:0.85rem;
+        ">
+  <i class="fa-solid fa-moon"></i>
+  <span>Dark</span>
+</button>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <div class="hero-tag">
+            <i class="fa-solid fa-ice-cream"></i>
+            Thickshakes & Ice Creams in Ulhasnagar
+          </div>
+          <h1 class="hero-title">
+            The creamiest <span>thickshakes</span> at Madhuban Chowk.
+          </h1>
+          <p class="hero-subtitle">
+            House of Creams (HOC) serves indulgent thickshakes, sundaes and ice creams that are
+            perfect for late-night cravings and friendly hangouts in Ulhasnagar.
+          </p>
+
+          <div class="hero-badges">
+            <span><i class="fa-solid fa-location-dot"></i> Madhuban Chowk, Ulhasnagar</span>
+            <span><i class="fa-solid fa-clock"></i> Open till late</span>
+            <span><i class="fa-solid fa-star"></i> Loved by locals</span>
+          </div>
+
+          <div class="hero-actions">
+            <!-- Link this to your Swiggy / Zomato if you want -->
+            <a href="https://www.swiggy.com/city/mumbai/house-of-creams-ulhasnagar-rest1088428"
+               target="_blank" rel="noopener"
+               class="btn-primary">
+              <i class="fa-solid fa-bag-shopping"></i>
+              Order on Swiggy
+            </a>
+
+            <!-- Link to scan landing page if you host it separately -->
+            <!-- <a href="https://your-scan-qr-page-url.com"
+               target="_blank" rel="noopener"
+               class="btn-ghost">
+              <i class="fa-solid fa-qrcode"></i>
+              Scan & Review page
+            </a> -->
+          </div>
+
+          <p class="hero-note">
+            Dine-in, takeaway and online orders available – scan the QR at the counter to review and follow us.
+          </p>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <div>
+                <div class="hero-card-title">House of Creams Reel</div>
+                <small>Quick 15s peek inside HOC</small>
+              </div>
+              <span class="hero-chip"><i class="fa-solid fa-music"></i> Insta style</span>
+            </div>
+
+           <div class="hero-video">
+  <video controls autoplay muted loop playsinline style="width:100%; height:100%; object-fit:cover; border:0;">
+    <source src="hoc-reel.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+
+            <div class="hero-card-footer">
+              <span>Best viewed with sound on.</span>
+              <span class="hero-pill"><i class="fa-brands fa-instagram"></i> Follow @house_of_creams_</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="section">
+      <div class="section-inner">
+        <h2 class="section-title">Why everyone loves HOC</h2>
+        <p class="section-subtitle">
+          From classic chocolate to loaded Oreo thickshakes, House of Creams is built for serious dessert lovers.
+        </p>
+
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <div class="highlight-icon orange">
+              <i class="fa-solid fa-mug-hot"></i>
+            </div>
+            <div class="highlight-title">Signature Thickshakes</div>
+            <p class="highlight-text">
+              Creamy, rich and perfectly blended – from Chocolate and Mango to Oreo and KitKat.
+            </p>
+          </div>
+
+          <div class="highlight-card">
+            <div class="highlight-icon pink">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <div class="highlight-title">Perfect Hangout Spot</div>
+            <p class="highlight-text">
+              A cosy vibe near Madhuban Chowk where friends, couples and families enjoy their treats.
+            </p>
+          </div>
+
+          <div class="highlight-card">
+            <div class="highlight-icon green">
+              <i class="fa-solid fa-motorcycle"></i>
+            </div>
+            <div class="highlight-title">Delivery on Swiggy</div>
+            <p class="highlight-text">
+              Order your favourites at home through Swiggy – same taste, zero effort.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU TEASER -->
+ <section id="menu" class="section" style="background:#fefce8;">
+  <div class="section-inner">
+    <h2 class="section-title">Popular thickshakes & desserts</h2>
+    <p class="section-subtitle">
+      A quick peek at some favourites. Visit us or check delivery apps for the full menu.
+    </p>
+
+    <div class="menu-grid">
+      <div class="item-card">
+        <span class="item-chip">Bestseller</span>
+        <div class="item-name">Mocha Chocolate Thickshake</div>
+        <div class="item-price">₹110</div>
+        <p class="item-desc">
+          Coffee and chocolate in one rich, velvety thickshake – for serious mocha lovers.
+        </p>
+      </div>
+
+      <div class="item-card">
+        <span class="item-chip">Customer Favourite</span>
+        <div class="item-name">Oreo Thickshake</div>
+        <div class="item-price">₹99</div>
+        <p class="item-desc">
+          Crushed Oreos, creamy ice cream and a perfect cookies-and-cream balance in every sip.
+        </p>
+      </div>
+
+      <div class="item-card">
+        <span class="item-chip">Season Special</span>
+        <div class="item-name">Mango Thickshake</div>
+        <div class="item-price">₹99</div>
+        <p class="item-desc">
+          Bright, tropical and full of mango flavour – feels like summer in a cup.
+        </p>
+      </div>
+    </div>
+
+    <!-- See full menu button -->
+    <div style="margin-top:16px;">
+      <a href="https://www.swiggy.com/city/mumbai/house-of-creams-ulhasnagar-rest1088428"
+         target="_blank" rel="noopener"
+         style="
+           display:inline-flex;
+           align-items:center;
+           gap:8px;
+           padding:10px 16px;
+           border-radius:999px;
+           background:#0f172a;
+           color:#f9fafb;
+           font-size:0.9rem;
+           box-shadow:0 8px 20px rgba(15,23,42,0.35);
+         ">
+        <i class="fa-solid fa-book-open"></i>
+        <span>See full menu</span>
+      </a>
+    </div>
+
+    <p class="menu-note">
+      Full live menu, prices and availability are always updated on Swiggy.
+    </p>
+  </div>
+</section>
+
+
+    <!-- QR CTA -->
+    <section id="qr" class="section qr-cta">
+      <div class="qr-cta-inner">
+        <div>
+          <div class="qr-tag">
+            <i class="fa-solid fa-qrcode"></i>
+            Counter QR Experience
+          </div>
+          <h2 class="section-title" style="color:#f9fafb;">
+            Scan once, review & follow everywhere.
+          </h2>
+          <p class="section-subtitle" style="color:#cbd5f5;">
+            At the counter you’ll find a QR sticker. Scan it and you’ll land on a simple page with
+            three buttons – Google Review, Instagram and our website.
+          </p>
+
+          <ul class="qr-steps">
+            <li>1. Scan QR on the counter.</li>
+            <li>2. Tap “Write a Google Review” to share your experience.</li>
+            <li>3. Tap “Follow us on Instagram” for offers & flavour updates.</li>
+            <li>4. Tap “Visit our Website” to come back here anytime.</li>
+          </ul>
+        </div>
+
+      <div class="qr-right-card"> 
+  <div class="qr-label">QR Sticker Preview</div>
+
+  <!-- Actual QR image, centered -->
+  <img src="hoc-qr.png" alt="House of Creams QR"
+       style="
+         display:block;
+         margin:0 auto 10px;
+         width:180px;
+         max-width:100%;
+         border-radius:18px;
+         border:2px solid #4b5563;
+       ">
+
+  <div class="qr-buttons">
+    <span class="qr-pill"><i class="fa-solid fa-star"></i> Google Review</span>
+    <span class="qr-pill"><i class="fa-brands fa-instagram"></i> Instagram</span>
+    <span class="qr-pill"><i class="fa-solid fa-globe"></i> Website</span>
+  </div>
+</div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="section-inner">
+        <h2 class="section-title">Visit House of Creams</h2>
+        <p class="section-subtitle">
+          Drop by with friends and family – or order online when you’re at home.
+        </p>
+
+        <div class="contact-grid">
+          <ul class="contact-list">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              Shop No. 6, near Madhuban Chowk, Ulhasnagar, Maharashtra
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              +91-91184 81399
+            </li>
+            <li>
+              <i class="fa-brands fa-instagram"></i>
+              <a href="https://www.instagram.com/house_of_creams_/" target="_blank" rel="noopener">
+                @house_of_creams_
+              </a>
+            </li>
+            <li>
+              <i class="fa-solid fa-bag-shopping"></i>
+              <a href="https://www.swiggy.com/city/mumbai/house-of-creams-ulhasnagar-rest1088428"
+                 target="_blank" rel="noopener">
+                Order on Swiggy
+              </a>
+            </li>
+          </ul>
+
+          <div class="hours-box">
+            <strong>Timings</strong>
+            <p>Mon – Sun: 12:00 PM to 12:00 AM (approx.)</p>
+            <p style="margin-top:6px;">
+              Hours may vary on holidays and weekends. Call or check delivery apps for live timings.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    Made with <span>♥</span> in Ulhasnagar – House of Creams (HOC). Scan the QR at our counter to review & follow us.
+  </footer>
+</body>
+<script>
+  const toggleBtn = document.getElementById('themeToggle');
+  const body = document.body;
+
+  // Load saved theme
+  const savedTheme = localStorage.getItem('hoc-theme');
+  if (savedTheme === 'dark') {
+    body.classList.add('dark');
+    toggleBtn.querySelector('i').classList.remove('fa-moon');
+    toggleBtn.querySelector('i').classList.add('fa-sun');
+    toggleBtn.querySelector('span').textContent = 'Light';
+  }
+
+  toggleBtn.addEventListener('click', () => {
+    const isDark = body.classList.toggle('dark');
+    localStorage.setItem('hoc-theme', isDark ? 'dark' : 'light');
+
+    if (isDark) {
+      toggleBtn.querySelector('i').classList.remove('fa-moon');
+      toggleBtn.querySelector('i').classList.add('fa-sun');
+      toggleBtn.querySelector('span').textContent = 'Light';
+    } else {
+      toggleBtn.querySelector('i').classList.remove('fa-sun');
+      toggleBtn.querySelector('i').classList.add('fa-moon');
+      toggleBtn.querySelector('span').textContent = 'Dark';
+    }
+  });
+</script>
+
+</html>
